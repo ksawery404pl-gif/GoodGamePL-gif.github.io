@@ -1,4 +1,4 @@
-GOODGAMEPL — strona serwera Minecraft
+ARMOR — strona serwera Minecraft
 
 Adres serwera ustawiony na: GoodGamePL.aternos.me
 
