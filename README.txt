@@ -1,6 +1,6 @@
-ARMOR — strona serwera Minecraft
+ARMOR — klan
 
-Adres serwera ustawiony na: GoodGamePL.aternos.me
+
 
 Rozpakuj ZIP i otwórz index.html, aby obejrzeć stronę.
 Formularz voucherów jest na razie demonstracyjny i wymaga backendu,
